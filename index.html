@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#527C91">
+  <meta name="description" content="MyAcadSpace keeps your academic documents organized in one local, student-friendly space.">
+  <title>MyAcadSpace | Your Academic Documents. One Organized Space.</title>
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+  <svg class="icon-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="i-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></symbol>
+    <symbol id="i-folder" viewBox="0 0 24 24"><path d="M3 7.5A2.5 2.5 0 0 1 5.5 5h4l2 2H18.5A2.5 2.5 0 0 1 21 9.5v8a2.5 2.5 0 0 1-2.5 2.5h-13A2.5 2.5 0 0 1 3 17.5z"/><path d="M3 10h18"/></symbol>
+    <symbol id="i-tag" viewBox="0 0 24 24"><path d="M20.6 13.4 13.4 20.6a2 2 0 0 1-2.8 0L3 13V4h9l8.6 8.6a.6.6 0 0 1 0 .8Z"/><circle cx="7.5" cy="8.5" r="1"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+    <symbol id="i-checklist" viewBox="0 0 24 24"><path d="M9 6h11M9 12h11M9 18h11"/><path d="m3 6 1 1 2-2M3 12l1 1 2-2M3 18l1 1 2-2"/></symbol>
+    <symbol id="i-award" viewBox="0 0 24 24"><circle cx="12" cy="8" r="5"/><path d="m8.5 12-1 9 4.5-2.5 4.5 2.5-1-9"/></symbol>
+    <symbol id="i-briefcase" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="14" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 12h18m-11 0v2h4v-2"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 19V5m0 14h17"/><rect x="7" y="12" width="3" height="5" rx=".5"/><rect x="13" y="8" width="3" height="9" rx=".5"/><rect x="19" y="4" width="3" height="13" rx=".5"/></symbol>
+    <symbol id="i-export" viewBox="0 0 24 24"><path d="M12 3v12m-4-4 4 4 4-4M5 17v3h14v-3"/></symbol>
+    <symbol id="i-settings" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="m19.4 15 .1.1 1.1.9-1 1.8-1.4-.5a8 8 0 0 1-1.5.9l-.2 1.5h-2.1l-.5-1.4a8 8 0 0 1-1.7 0l-.5 1.4h-2.1l-.2-1.5a8 8 0 0 1-1.5-.9l-1.4.5-1-1.8 1.1-.9a8 8 0 0 1 0-1.8l-1.1-.9 1-1.8 1.4.5a8 8 0 0 1 1.5-.9l.2-1.5h2.1l.5 1.4a8 8 0 0 1 1.7 0l.5-1.4h2.1l.2 1.5a8 8 0 0 1 1.5.9l1.4-.5 1 1.8-1.1.9a8 8 0 0 1 0 1.8Z" transform="translate(-1 -1) scale(1.08)"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 4.5 4.5"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20.5 15.5A8.5 8.5 0 0 1 8.5 3.5 8.5 8.5 0 1 0 20.5 15.5Z"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></symbol>
+    <symbol id="i-upload" viewBox="0 0 24 24"><path d="M12 16V4m-4 4 4-4 4 4M4 16v4h16v-4"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+    <symbol id="i-file" viewBox="0 0 24 24"><path d="M13 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V10z"/><path d="M13 3v7h7m-11 4h6m-6 4h6"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11Z"/><path d="m9 12 2 2 4-4"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14m-7-7h14"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+  </svg>
+
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar" aria-label="Main navigation">
+      <a class="brand" href="#dashboard" aria-label="MyAcadSpace dashboard">
+        <span class="brand-mark"><svg class="icon"><use href="#i-file"/></svg><span class="brand-spark"></span></span>
+        <span class="brand-copy"><strong>MyAcadSpace</strong><small>STUDENT DOCUMENTS</small></span>
+      </a>
+
+      <div class="nav-caption">WORKSPACE</div>
+      <nav class="primary-nav" aria-label="Workspace">
+        <button class="nav-item is-active" type="button" data-view="dashboard"><svg class="icon"><use href="#i-grid"/></svg><span>Dashboard</span></button>
+        <button class="nav-item" type="button" data-view="documents"><svg class="icon"><use href="#i-folder"/></svg><span>My Documents</span><span class="nav-count">0</span></button>
+        <button class="nav-item" type="button" data-view="categories"><svg class="icon"><use href="#i-tag"/></svg><span>Categories</span></button>
+        <button class="nav-item" type="button" data-view="expiry"><svg class="icon"><use href="#i-clock"/></svg><span>Expiry Tracker</span></button>
+        <button class="nav-item" type="button" data-view="checklist"><svg class="icon"><use href="#i-checklist"/></svg><span>Document Checklist</span></button>
+        <button class="nav-item" type="button" data-view="resume"><svg class="icon"><use href="#i-award"/></svg><span>Resume Vault</span></button>
+        <button class="nav-item" type="button" data-view="projects"><svg class="icon"><use href="#i-briefcase"/></svg><span>Project Vault</span></button>
+      </nav>
+
+      <div class="nav-caption nav-caption-tools">TOOLS</div>
+      <nav class="secondary-nav" aria-label="Tools">
+        <button class="nav-item" type="button" data-view="analytics"><svg class="icon"><use href="#i-chart"/></svg><span>Analytics</span></button>
+        <button class="nav-item" type="button" data-view="export"><svg class="icon"><use href="#i-export"/></svg><span>Export Center</span></button>
+        <button class="nav-item" type="button" data-view="settings"><svg class="icon"><use href="#i-settings"/></svg><span>Settings</span></button>
+      </nav>
+
+      <div class="sidebar-bottom">
+        <div class="local-note"><span class="local-note-icon"><svg class="icon"><use href="#i-shield"/></svg></span><div><strong>Stored on this device</strong><span>Your files stay in your browser.</span></div></div>
+        <button class="profile-button" type="button" aria-label="Profile settings" data-view="settings">
+          <span class="avatar">S</span><span class="profile-copy"><strong>Student space</strong><small>Personal workspace</small></span><span class="profile-dots" aria-hidden="true">···</span>
+        </button>
+      </div>
+    </aside>
+
+    <div class="mobile-scrim" id="mobile-scrim"></div>
+    <main class="main-area">
+      <header class="topbar">
+        <button class="icon-button menu-button" id="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false"><svg class="icon"><use href="#i-menu"/></svg></button>
+        <div class="breadcrumb"><span>Workspace</span><span class="breadcrumb-slash">/</span><strong id="breadcrumb-current">Dashboard</strong></div>
+        <div class="topbar-actions">
+          <label class="search-box"><svg class="icon"><use href="#i-search"/></svg><input id="quick-search" type="search" placeholder="Search your space" aria-label="Search your space"><kbd>⌘ K</kbd></label>
+          <button class="icon-button theme-button" id="theme-toggle" type="button" aria-label="Switch to dark theme" title="Switch theme"><svg class="icon"><use id="theme-icon" href="#i-moon"/></svg></button>
+          <span class="topbar-divider"></span>
+          <span class="topbar-avatar" aria-label="Student profile">S</span>
+        </div>
+      </header>
+
+      <div class="page-content" id="page-content">
+        <section class="welcome-row">
+          <div>
+            <p class="eyebrow" id="today-label">YOUR ACADEMIC HOME</p>
+            <h1>Good to see you<span class="title-period">.</span></h1>
+            <p class="welcome-subtitle">Your academic documents. One organized space.</p>
+          </div>
+          <button class="button button-primary" id="upload-button" type="button"><svg class="icon"><use href="#i-upload"/></svg><span>Upload documents</span></button>
+          <input id="file-picker" type="file" hidden multiple accept=".pdf,.doc,.docx,.jpg,.jpeg,.png,.ppt,.pptx,.zip">
+        </section>
+
+        <section class="stats-grid" aria-label="Document overview">
+          <article class="stat-card">
+            <div class="stat-top"><span class="stat-label">Total documents</span><span class="stat-icon stat-icon-blue"><svg class="icon"><use href="#i-folder"/></svg></span></div>
+            <div class="stat-value">0</div><div class="stat-foot"><span class="stat-dot dot-blue"></span>Ready for your first upload</div>
+          </article>
+          <article class="stat-card">
+            <div class="stat-top"><span class="stat-label">Categories</span><span class="stat-icon stat-icon-orange"><svg class="icon"><use href="#i-tag"/></svg></span></div>
+            <div class="stat-value">7</div><div class="stat-foot">Academic folders to get started</div>
+          </article>
+          <article class="stat-card">
+            <div class="stat-top"><span class="stat-label">Storage used</span><span class="stat-icon stat-icon-green"><svg class="icon"><use href="#i-chart"/></svg></span></div>
+            <div class="stat-value">0 <span class="stat-unit">B</span></div><div class="stat-foot">Stored locally in this browser</div>
+          </article>
+          <article class="stat-card">
+            <div class="stat-top"><span class="stat-label">Expiring soon</span><span class="stat-icon stat-icon-rose"><svg class="icon"><use href="#i-clock"/></svg></span></div>
+            <div class="stat-value">0</div><div class="stat-foot">No expiry dates to track yet</div>
+          </article>
+        </section>
+
+        <section class="dashboard-grid">
+          <article class="panel recent-panel">
+            <div class="panel-heading"><div><h2>Recent documents</h2><p>Your latest additions, all in one place.</p></div><button class="text-button" type="button" data-view="documents">View all <svg class="icon"><use href="#i-arrow"/></svg></button></div>
+            <div class="empty-documents">
+              <div class="empty-illustration" aria-hidden="true"><div class="paper paper-back"></div><div class="paper paper-front"><span></span><span></span><span></span></div><div class="empty-plus"><svg class="icon"><use href="#i-plus"/></svg></div></div>
+              <h3>Your space is ready</h3><p>Add your first academic document to start building your personal vault.</p>
+              <button class="button button-secondary" type="button" id="empty-upload-button"><svg class="icon"><use href="#i-upload"/></svg><span>Choose a file</span></button>
+            </div>
+          </article>
+
+          <article class="panel storage-panel">
+            <div class="panel-heading"><div><h2>Storage overview</h2><p>Your browser storage at a glance.</p></div><span class="subtle-icon"><svg class="icon"><use href="#i-chart"/></svg></span></div>
+            <div class="storage-total"><strong>0 <span>B</span></strong><span>used so far</span></div>
+            <div class="storage-track" role="img" aria-label="No browser storage used yet"><span></span></div>
+            <div class="storage-legend"><span><i class="legend-swatch"></i>Documents</span><strong>0 B</strong></div>
+            <div class="storage-divider"></div>
+            <div class="storage-availability"><span>Browser storage</span><span class="availability-pill"><i></i>Available</span></div>
+            <p class="storage-footnote">Storage estimates depend on your browser and device.</p>
+          </article>
+        </section>
+
+        <section class="lower-grid">
+          <article class="panel categories-panel">
+            <div class="panel-heading"><div><h2>Your categories</h2><p>A place for every part of your academic life.</p></div><button class="text-button" type="button" data-view="categories">See categories <svg class="icon"><use href="#i-arrow"/></svg></button></div>
+            <div class="category-list">
+              <div class="category-row"><span class="category-symbol category-symbol-blue"><svg class="icon"><use href="#i-folder"/></svg></span><span class="category-name">Academic Records</span><span class="category-bar"><i style="width:0%"></i></span><span class="category-count">0</span></div>
+              <div class="category-row"><span class="category-symbol category-symbol-orange"><svg class="icon"><use href="#i-award"/></svg></span><span class="category-name">Certificates</span><span class="category-bar"><i style="width:0%"></i></span><span class="category-count">0</span></div>
+              <div class="category-row"><span class="category-symbol category-symbol-green"><svg class="icon"><use href="#i-briefcase"/></svg></span><span class="category-name">Projects</span><span class="category-bar"><i style="width:0%"></i></span><span class="category-count">0</span></div>
+              <div class="category-row"><span class="category-symbol category-symbol-rose"><svg class="icon"><use href="#i-file"/></svg></span><span class="category-name">Resume</span><span class="category-bar"><i style="width:0%"></i></span><span class="category-count">0</span></div>
+            </div>
+            <div class="category-more">Plus 3 more categories <span>Placement, Personal, Other</span></div>
+          </article>
+
+          <article class="panel checklist-panel">
+            <div class="panel-heading"><div><h2>Document checklist</h2><p>Keep track of what you’ll need.</p></div><span class="checklist-counter">0 <span>/ 10</span></span></div>
+            <div class="checklist-progress"><span></span></div>
+            <div class="checklist-empty"><span class="checklist-empty-mark"><svg class="icon"><use href="#i-checklist"/></svg></span><span>Nothing checked off yet</span></div>
+            <button class="text-button checklist-link" type="button" data-view="checklist">Open checklist <svg class="icon"><use href="#i-arrow"/></svg></button>
+          </article>
+        </section>
+
+        <footer class="page-footer"><span><i class="footer-dot"></i>Private to this browser</span><span>MyAcadSpace <b>·</b> Your Academic Documents. One Organized Space.</span></footer>
+      </div>
+    </main>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="js/app.js" defer></script>
+</body>
+</html>
