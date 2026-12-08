@@ -218,13 +218,6 @@ Contributions and suggestions are welcome.
 
 ---
 
-## Author
-
-**Kavya Darshini A**
-
-Computer Science and Engineering
-
----
 
 ### MyAcadSpace
 
